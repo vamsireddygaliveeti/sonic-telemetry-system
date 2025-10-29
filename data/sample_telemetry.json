@@ -1,0 +1,32 @@
+[
+    {
+        "timestamp": "20:28:45",
+        "BGP_updates": 1,
+        "packet_loss": 0.4,
+        "latency_ms": 17.84
+    },
+    {
+        "timestamp": "20:28:46",
+        "BGP_updates": 9,
+        "packet_loss": 0.06,
+        "latency_ms": 8.5
+    },
+    {
+        "timestamp": "20:28:47",
+        "BGP_updates": 2,
+        "packet_loss": 0.07,
+        "latency_ms": 33.78
+    },
+    {
+        "timestamp": "20:28:48",
+        "BGP_updates": 4,
+        "packet_loss": 0.45,
+        "latency_ms": 48.07
+    },
+    {
+        "timestamp": "20:28:49",
+        "BGP_updates": 9,
+        "packet_loss": 0.2,
+        "latency_ms": 13.32
+    }
+]
